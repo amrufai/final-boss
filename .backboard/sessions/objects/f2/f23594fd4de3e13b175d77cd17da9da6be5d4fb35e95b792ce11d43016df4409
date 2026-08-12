@@ -1,0 +1,4 @@
+Flask>=3.1
+backboard-sdk>=1.5
+asgiref>=3.8
+python-dotenv>=1.0

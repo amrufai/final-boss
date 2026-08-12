@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opportunity Scout</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark">&#9670;</span>
+      <div>
+        <h1>Opportunity Scout</h1>
+        <p class="tagline">Four AI agents. One career pipeline.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="input-panel">
+      <label for="profile-input">Your profile</label>
+      <textarea id="profile-input" placeholder="Describe your skills, education, experience, and the kinds of opportunities you're looking for...">I possess skills in front-end and Python development, with an EEE degree (Second Class Upper) and experience from a one-year software development internship. I am interested in remote software engineering fellowships, cloud/DevOps certifications, and opportunities in AI applications for smart grids.</textarea>
+      <button id="find-btn">Find Opportunities</button>
+
+      <div id="status-panel" class="status-panel hidden">
+        <div class="status-row" data-step="scout">
+          <span class="status-dot"></span>
+          <span class="status-text">Scout is searching for real opportunities...</span>
+        </div>
+        <div class="status-row" data-step="strategist">
+          <span class="status-dot"></span>
+          <span class="status-text">Strategist is ranking matches...</span>
+        </div>
+        <div class="status-row" data-step="advocate">
+          <span class="status-dot"></span>
+          <span class="status-text">Advocate is drafting a pitch...</span>
+        </div>
+        <div class="status-row" data-step="critic">
+          <span class="status-dot"></span>
+          <span class="status-text">Critic is reviewing the draft...</span>
+        </div>
+        <div class="status-row" data-step="revise">
+          <span class="status-dot"></span>
+          <span class="status-text">Advocate is revising the pitch...</span>
+        </div>
+      </div>
+
+      <div id="error-panel" class="error-panel hidden"></div>
+    </section>
+
+    <section id="results-panel" class="results-panel hidden">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="raw">Raw Findings <span class="tab-agent">Scout</span></button>
+        <button class="tab-btn" data-tab="ranked">Ranked Matches <span class="tab-agent">Strategist</span></button>
+        <button class="tab-btn" data-tab="draft">First Draft <span class="tab-agent">Advocate</span></button>
+        <button class="tab-btn" data-tab="critique">Critic's Notes <span class="tab-agent">Critic</span></button>
+        <button class="tab-btn" data-tab="final">Final Pitch <span class="tab-agent">Advocate</span></button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="tab-panel active" id="tab-raw"></div>
+        <div class="tab-panel" id="tab-ranked"></div>
+        <div class="tab-panel" id="tab-draft"></div>
+        <div class="tab-panel" id="tab-critique"></div>
+        <div class="tab-panel" id="tab-final"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

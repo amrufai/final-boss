@@ -1,0 +1,5 @@
+{"timestamp":"2026-08-12T21:47:14.944Z","session_id":"sess_baa52a15","sequence":0,"source":"client","type":"session:created","payload":{"type":"session:created","sessionId":"sess_baa52a15","threadId":null}}
+{"timestamp":"2026-08-12T21:52:35.562Z","session_id":"sess_baa52a15","sequence":1,"source":"client","type":"turn:start","payload":{"type":"turn:start","turnId":"turn_7e43837b"}}
+{"timestamp":"2026-08-12T21:52:35.562Z","session_id":"sess_baa52a15","sequence":2,"source":"client","type":"user:message","payload":{"type":"user:message","text":"logout"}}
+{"timestamp":"2026-08-12T21:52:35.590Z","session_id":"sess_baa52a15","sequence":3,"source":"client","type":"run:error","payload":{"type":"run:error","error":"Header 'X-API-Key' has invalid value: '“espr_hFXWVxmF74rgNhiVS_wLIHwxOoVxaoWdjnRHaP3jm4w”'"}}
+{"timestamp":"2026-08-12T21:52:35.591Z","session_id":"sess_baa52a15","sequence":4,"source":"client","type":"turn:end","payload":{"type":"turn:end","turnId":"turn_7e43837b","status":"failed","durationMs":29}}
